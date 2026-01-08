@@ -57,13 +57,13 @@ export default function Register() {
           onChange={(e) => setPassword(e.target.value)}
         />
 
-        <button className="w-full bg-green-600 text-white py-2 rounded">
+        <button className="w-full bg-secondary text-white py-2 rounded hover:bg-secondary-700">
           Register
         </button>
 
         <p className="text-center mt-4">
           Already have an account?{" "}
-          <Link className="text-blue-600" to="/">
+          <Link className="text-primary" to="/">
             Login
           </Link>
         </p>

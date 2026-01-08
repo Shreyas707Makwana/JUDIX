@@ -48,13 +48,13 @@ export default function Login() {
           onChange={(e) => setPassword(e.target.value)}
         />
 
-        <button className="w-full bg-blue-600 text-white py-2 rounded">
+        <button className="w-full bg-primary text-white py-2 rounded hover:bg-primary-700">
           Login
         </button>
 
         <p className="text-center mt-4">
           Don't have an account?{" "}
-          <Link className="text-blue-600" to="/register">
+          <Link className="text-primary" to="/register">
             Register
           </Link>
         </p>
