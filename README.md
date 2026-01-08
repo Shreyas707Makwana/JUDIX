@@ -4,15 +4,6 @@ Production-ready web app with JWT authentication, a protected dashboard, and end
 
 ---
 
-## 🌐 Live Demo
-
-- **Frontend (Vercel):** https://judix-assignement.vercel.app/  
-- **Backend (Render):** https://judix-assignement.onrender.com
-
-
-
----
-
 ## 🧰 Tech Stack
 
 ### Frontend
