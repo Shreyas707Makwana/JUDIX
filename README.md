@@ -1,13 +1,13 @@
-# 🚀 Judix Assignment – Full Stack Task Management System
+# 🚀 Judix Assignment – Full-Stack Task Management
 
-A production-ready **full-stack web application** featuring **JWT-based authentication**, a **protected dashboard**, and **CRUD operations** on tasks. The application is built with a scalable architecture and deployed to the cloud.
+Production-ready web app with JWT authentication, a protected dashboard, and end‑to‑end task CRUD. Built for scalability and deployed to the cloud.
 
 ---
 
 ## 🌐 Live Demo
 
-- **Frontend (Vercel):** [https://your-frontend-url.vercel.app](https://judix-assignement.vercel.app/)  
-- **Backend (Render):** [https://your-backend-url.onrender.com  ](https://judix-assignement.onrender.com)
+- **Frontend (Vercel):** https://judix-assignement.vercel.app/  
+- **Backend (Render):** https://judix-assignement.onrender.com
 
 
 
@@ -39,27 +39,26 @@ A production-ready **full-stack web application** featuring **JWT-based authenti
 ## ✨ Features
 
 ### 🔐 Authentication
-- User registration
-- User login
+- User registration & login
 - JWT-based authentication
-- Secure password hashing using bcrypt
-- Logout functionality
+- Secure password hashing (bcrypt)
+- Logout
 - Protected routes (dashboard requires login)
 
 ### 📋 Dashboard (Task Management)
-- Create new tasks
-- View all tasks
-- Update task status (pending/done)
+- Create tasks
+- View tasks
+- Update status (pending/done)
 - Delete tasks
 - Search tasks
-- User-specific data isolation
+- User-specific isolation
 
 ### 🛡️ Security
 - Password hashing
 - JWT verification middleware
 - Protected API routes
-- CORS properly configured
-- Environment variables for secrets
+- Proper CORS configuration
+- Environment variables for secrets (never commit .env)
 
 ---
 
@@ -78,19 +77,12 @@ judix-assignment/
 backend/
 
 ├── src/
-
 │ ├── models/
-
 │ ├── controllers/
-
 │ ├── routes/
-
 │ ├── middleware/
-
 │ └── config/
-
 ├── server.js
-
 └── package.json
 
 
@@ -115,29 +107,30 @@ backend/
 | DELETE | /api/tasks/:id | Delete task |
 
 ### 🔑 Authorization Header
+Use the following header for protected endpoints:
+
+Authorization: Bearer <JWT_TOKEN>
 
 
 ---
 
 ## 🧪 Postman Usage
 
-1. Call `/api/auth/login` to get JWT token  
-2. In Postman, go to **Headers** and add:
+1. Call `/api/auth/login` to get a JWT token.
+2. In Postman, add header: `Authorization: Bearer <token>`.
+3. Use task APIs normally.
 
-3. Use the task APIs normally.
-
-(You may also export and attach the Postman collection if required.)
+(You may also export and attach a Postman collection if required.)
 
 ---
 
-## 🛠️ Local Setup Instructions
+## 🛠️ Local Setup
 
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/judix-assignment.git
+git clone https://github.com/<your-username>/judix-assignment.git
 cd judix-assignment
-
 ```
 ### 2️⃣ Backend Setup
 ```bash
@@ -145,10 +138,14 @@ cd backend
 npm install
 ```
 
-### Create a .env file:
+### Environment (.env)
+Copy `backend/.env.example` to `backend/.env` and fill values:
+
 ```bash
+PORT=5000
 MONGO_URI=your_mongodb_uri
 JWT_SECRET=your_secret_key
+ALLOWED_ORIGINS=http://localhost:5173
 ```
 ### Run backend:
 ```bash
@@ -160,7 +157,9 @@ npm run dev
 cd frontend
 npm install
 ```
-### Create a .env file:
+### Environment (.env)
+Copy `frontend/.env.example` to `frontend/.env` and set:
+
 ```bash
 VITE_API_URL=http://localhost:5000/api
 ```
@@ -198,16 +197,23 @@ npm run dev
 - Environment-based configuration
 - CI/CD pipelines (GitHub Actions)
 - CDN (Vercel)
-- Future Docker containerization support
+- Docker containerization (future-ready)
+
+### Security & Secrets
+
+- `.env` files are ignored by git via `.gitignore`.
+- Share configurations using `*.env.example` files only.
+- Rotate `JWT_SECRET` on compromise; prefer long, random values.
+- Scope CORS via `ALLOWED_ORIGINS`.
 
 
 --
 
-## 👨‍💻 Author
+## 👨‍💻 Maintainer
 
-**Om Gaikwad**  
-B.Tech ECE, IIIT Pune  
-Full Stack & ML Developer
+**Shreyas Makwana**  
+IIIT Vadodara  
+Full‑Stack Developer
 
 
 

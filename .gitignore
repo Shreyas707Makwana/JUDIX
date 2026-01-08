@@ -1,0 +1,34 @@
+# Node/Vite workspace ignores
+node_modules/
+
+# Build outputs
+backend/dist/
+frontend/dist/
+backend/build/
+frontend/build/
+coverage/
+
+# Environment files (never commit secrets)
+.env
+.env.*
+backend/.env
+frontend/.env
+backend/.env.local
+frontend/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc caches
+*.cache
+.vercel/
+.render/
